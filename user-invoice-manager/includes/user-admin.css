@@ -1,0 +1,41 @@
+select{
+    max-width:100% !important;
+   height: 35px;
+}
+textarea.form-control {
+    height: 36px;
+}
+.form-label{
+    display: block;
+}
+.action_image{
+    width:20px;
+    cursor: pointer;
+}
+.payment-summery p{
+    font-size: 18px;
+}
+.payment-summery{
+padding:15px;
+box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+width: 286px;
+margin-left: auto;
+}
+.wp-person a:focus .gravatar, a:focus, a:focus .media-icon img, a:focus .plugin-icon {
+ box-shadow: none;
+}
+.invoice_download_btn{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.invoice_download_btn{
+    margin-top:30px;
+}
+.invoice_download_btn .button-primary, .invoice_download_btn .btn-success{
+    padding: 3px 10px;
+}
+.invoice_download_btn p.submit {
+    padding: 0;
+    margin: 0;
+}

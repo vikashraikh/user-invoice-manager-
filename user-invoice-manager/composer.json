@@ -1,0 +1,17 @@
+{
+    "name": "aoc/user-invoice-manager",
+    "autoload": {
+        "psr-4": {
+            "Aoc\\UserInvoiceManager\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Shubham Forebear",
+            "email": "shubhams.forebear@gmail.com"
+        }
+    ],
+    "require": {
+        "mpdf/mpdf": "^8.2"
+    }
+}
